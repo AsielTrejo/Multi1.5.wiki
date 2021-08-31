@@ -3,6 +3,8 @@ Hay que insertar la función en el código y también los límites (tanto superi
 
 Como futuras mejoras se podría introducir en terminal tanto la petición de limites superiores como inferiores, como la función a integrar, y no tener que recompilar para ejecutar cada vez.
 
+En esta ocasión se fue específico en la función y el intervalo a integrar, los cuales son adjuntado
+
 Para compilar y correr el programa (una vez instalado openMP), son las siguientes líneas de código en terminal
 gcc-11 -fopenmp IntegralMetNum.c -o test
 ./test
